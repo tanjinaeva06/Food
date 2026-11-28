@@ -1,0 +1,6 @@
+{
+  "name": "The Flavour Map of Bangladesh",
+  "description": "A 64-episode cinematic culinary documentary series and production bible mapping Bangladesh's verified regional food heritage across 64 districts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
